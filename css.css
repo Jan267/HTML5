@@ -1,0 +1,79 @@
+
+/* Lehe üldine kujundus */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+/* Päis */
+header {
+    text-align: center;
+    padding: 20px;
+}
+
+/* Menüü */
+nav ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    list-style: none;
+    padding: 0;
+}
+
+nav a {
+    text-decoration: none;
+    color: black;
+    font-size: 18px;
+}
+
+nav a:hover {
+    color: blue;
+    text-decoration: underline;
+}
+
+/* Põhisisu */
+main {
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+/* Jalus */
+footer {
+    text-align: center;
+    padding: 20px;
+}
+
+
+
+/* Kodutööde ja tunnitööde jaotised */
+.tood {
+    background-color: #f5f5f5;
+    border: 1px solid #dddddd;
+    border-radius: 10px;
+    padding: 20px;
+    margin-top: 25px;
+}
+
+.tood h2 {
+    margin-top: 0;
+}
+
+.tood ul {
+    padding-left: 25px;
+}
+
+.tood li {
+    margin-bottom: 10px;
+}
+
+.tood a {
+    color: #0066cc;
+    text-decoration: none;
+}
+
+.tood a:hover {
+    text-decoration: underline;
+}
