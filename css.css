@@ -16,23 +16,42 @@ header {
 nav ul {
     display: flex;
     justify-content: center;
-    align-items: center;
-    gap: 30px;
+    flex-wrap: wrap;
     list-style: none;
+    gap: 15px;
     padding: 0;
+    margin: 20px 0;
 }
 
+/* Menüünupud */
 nav a {
+    display: block;
+    background-color: #2563eb;
+    color: white;
+    padding: 12px 25px;
     text-decoration: none;
-    color: black;
-    font-size: 18px;
+    border-radius: 8px;
+    font-weight: 500;
+    transition: 0.3s;
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.15);
 }
 
+/* Hiirega nupule liikudes */
 nav a:hover {
-    color: blue;
-    text-decoration: underline;
+    background-color: #1d4ed8;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.2);
 }
 
+/* Aktiivne leht */
+nav a.active {
+    background-color: #1e40af;
+}
+
+/* Nupule vajutades */
+nav a:active {
+    transform: scale(0.96);
+}
 /* Põhisisu */
 main {
     max-width: 1000px;
