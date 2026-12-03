@@ -85,30 +85,83 @@ hr {
 
 /* Kodutööde ja tunnitööde jaotised */
 .tood {
-    background-color: #f5f5f5;
-    border: 1px solid #dddddd;
-    border-radius: 10px;
-    padding: 20px;
-    margin-top: 25px;
+    background: transparent;
+    border: none;
+    padding: 0;
+    margin-top: 20px;
 }
 
+/* Jaotise pealkiri */
 .tood h2 {
-    margin-top: 0;
+    font-size: 28px;
+    margin-bottom: 25px;
+    color: #14243d;
 }
 
+/* Tööde paigutus */
 .tood ul {
-    padding-left: 25px;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    gap: 20px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
 }
 
 .tood li {
-    margin-bottom: 10px;
+    margin: 0;
 }
 
+/* Töö kaart */
 .tood a {
-    color: #0066cc;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    height: 100%;
+    background-color: white;
+    padding: 25px;
+    border-radius: 12px;
+    border: 1px solid #e2e8f0;
+    color: #1e293b;
+    font-size: 18px;
+    font-weight: 600;
     text-decoration: none;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.06);
+    transition: 0.3s;
 }
 
+/* Ikoon kaardi alguses */
+.tood a::before {
+    content: "📄";
+    font-size: 26px;
+    background-color: #dbeafe;
+    padding: 10px;
+    border-radius: 8px;
+    width: fit-content;
+}
+
+/* Ava töö */
+.tood a::after {
+    content: "Ava töö →";
+    color: #2563eb;
+    font-size: 14px;
+    margin-top: auto;
+}
+
+/* Hiirega kaardile liikudes */
 .tood a:hover {
-    text-decoration: underline;
+    transform: translateY(-5px);
+    border-color: #2563eb;
+    box-shadow: 0 8px 20px rgba(37, 99, 235, 0.15);
+}
+
+/* Mobiilivaade */
+@media (max-width: 600px) {
+    .tood ul {
+        grid-template-columns: 1fr;
+    }
+
+    main {
+        padding: 15px;
+    }
 }
