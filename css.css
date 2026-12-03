@@ -70,6 +70,27 @@ footer {
 footer a {
     color: white;
 }
+/* Footeri sisu */
+footer p {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    margin: 0;
+}
+/* GitHubi logo */
+.github-logo {
+    width: 28px;
+    height: 28px;
+    filter: invert(1);
+    vertical-align: middle;
+    transition: 0.3s;
+}
+/* GitHubi logo animatsioon */
+.github-logo:hover {
+    transform: scale(1.2);
+    opacity: 0.8;
+}
 hr {
     display: none;
 }
