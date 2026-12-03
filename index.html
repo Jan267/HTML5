@@ -8,15 +8,13 @@
     <title>Avaleht | Jani HTML-harjutused</title>
     <link rel="icon" type="image/x-icon" href="img/favicon.ico">
     <link rel="stylesheet" href="css.css">
+    <link rel="stylesheet"href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
     <link rel="apple-touch-icon" sizes="180x180" href="img/apple-touch-icon.png">
     <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32x32.png">
     <link rel="icon" type="image/png" sizes="16x16" href="img/favicon-16x16.png">
     <link rel="manifest" href="img/site.webmanifest">
-    
 </head>
-
 <body>
-
     <header>
         <h1>Jani HTML-harjutused</h1>
 
@@ -28,12 +26,33 @@
             </ul>
         </nav>
     </header>
-
-
 <main>
-    <h2>Tere tulemast!</h2>
-    <p>See on minu HTML-kodutööde ja tunnitööde avaleht.</p>
-
+    <section class="avalehe-sissejuhatus">
+        <h2>Tere tulemast!</h2>
+        <p>Siit leiad minu HTML5 kursuse kodutööd ja tunnis tehtud harjutused.</p>
+    </section>
+ <section class="avalehe-kaardid">
+        <article class="avalehe-kaart">
+            <div class="kaardi-ikoon">
+                <i class="fa-solid fa-house"></i>
+            </div>
+            <h3>Minu kodutööd</h3>
+            <p>Iseseisvalt tehtud ülesanded</p>
+            <a href="kodutööd.html" class="kaardi-nupp">
+                Vaata ülesandeid →
+            </a>
+        </article>
+        <article class="avalehe-kaart">
+            <div class="kaardi-ikoon">
+                <i class="fa-solid fa-code"></i>
+            </div>
+            <h3>Minu tunnitööd</h3>
+            <p>Tunnis tehtud HTML5 harjutused</p>
+            <a href="tunnitööd.html" class="kaardi-nupp">
+                Vaata ülesandeid →
+            </a>
+        </article>
+    </section>
 </main>
 <footer>
     <p>
@@ -48,6 +67,5 @@
         </a>
     </p>
 </footer>
-
 </body>
 </html>
