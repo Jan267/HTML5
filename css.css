@@ -82,7 +82,6 @@ footer p {
 .github-logo {
     width: 28px;
     height: 28px;
-    filter: invert(1);
     vertical-align: middle;
     transition: 0.3s;
 }
