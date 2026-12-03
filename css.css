@@ -1,12 +1,13 @@
-
 /* Lehe üldine kujundus */
 body {
     margin: 0;
     font-family: "Segoe UI", Arial, sans-serif;
     background-color: #f1f5f9;
     color: #1e293b;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
 }
-
 /* Päis */
 header {
     background-color: #14243d;
@@ -14,7 +15,6 @@ header {
     padding: 25px;
     text-align: center;
 }
-
 /* Menüü */
 nav ul {
     display: flex;
@@ -25,7 +25,6 @@ nav ul {
     padding: 0;
     margin: 20px 0;
 }
-
 /* Menüünupud */
 nav a {
     display: block;
@@ -38,19 +37,16 @@ nav a {
     transition: 0.3s;
     box-shadow: 0 3px 6px rgba(0, 0, 0, 0.15);
 }
-
 /* Hiirega nupule liikudes */
 nav a:hover {
     background-color: #1d4ed8;
     transform: translateY(-3px);
     box-shadow: 0 5px 10px rgba(0, 0, 0, 0.2);
 }
-
 /* Aktiivne leht */
 nav a.active {
     background-color: #1e40af;
 }
-
 /* Nupule vajutades */
 nav a:active {
     transform: scale(0.96);
@@ -58,10 +54,11 @@ nav a:active {
 /* Põhisisu */
 main {
     max-width: 1100px;
+    width: 100%;
     margin: 30px auto;
     padding: 20px;
+    flex: 1;
 }
-
 /* Jalus */
 footer {
     background-color: #14243d;
@@ -70,19 +67,15 @@ footer {
     padding: 20px;
     margin-top: auto;
 }
-
 footer a {
     color: white;
 }
-
 hr {
     display: none;
 }
-
 * {
     box-sizing: border-box;
 }
-
 /* Kodutööde ja tunnitööde jaotised */
 .tood {
     background: transparent;
