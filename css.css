@@ -156,6 +156,7 @@ nav a:active,
 .tood {
     margin-top: 20px;
 }
+.tood h1,
 .tood h2 {
     font-size: 28px;
     margin-bottom: 25px;
@@ -262,7 +263,7 @@ footer .github-logo {
     .avalehe-sissejuhatus h1,
     .avalehe-sissejuhatus h2 {
         font-size: 26px;
-    }
+    .tood h1,
     .tood h2 {
         font-size: 24px;
     }
