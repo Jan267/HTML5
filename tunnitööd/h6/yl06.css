@@ -1,16 +1,3 @@
-/* VÄRVID */
-:root {
-    --taust: #f1f5f9;
-    --tumesinine: #14243d;
-    --sinine: #2563eb;
-    --sinine-hover: #1d4ed8;
-    --sinine-aktiivne: #1e40af;
-    --helesinine: #dbeafe;
-    --tekst: #1e293b;
-    --hall-tekst: #64748b;
-    --raam: #e2e8f0;
-    --valge: #ffffff;
-}
 body {
     margin: 0;
     font-family: Arial, sans-serif;
