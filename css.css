@@ -1,21 +1,46 @@
-/* Lehe üldine kujundus */
+/* VÄRVID */
+:root {
+    --taust: #f1f5f9;
+    --tumesinine: #14243d;
+    --sinine: #2563eb;
+    --sinine-hover: #1d4ed8;
+    --sinine-aktiivne: #1e40af;
+    --helesinine: #dbeafe;
+    --tekst: #1e293b;
+    --hall-tekst: #64748b;
+    --raam: #e2e8f0;
+    --valge: #ffffff;
+}
+/* LEHE ÜLDINE KUJUNDUS           */
+* {
+    box-sizing: border-box;
+}
 body {
     margin: 0;
     font-family: "Segoe UI", Arial, sans-serif;
-    background-color: #f1f5f9;
-    color: #1e293b;
+    background-color: var(--taust);
+    color: var(--tekst);
     min-height: 100vh;
     display: flex;
     flex-direction: column;
 }
-/* Päis */
+main {
+    max-width: 1100px;
+    width: 100%;
+    margin: 30px auto;
+    padding: 20px;
+    flex: 1;
+}
+hr {
+    display: none;
+   }
+/* PÄIS JA MENÜÜ */
 header {
-    background-color: #14243d;
-    color: white;
+    background-color: var(--tumesinine);
+    color: var(--valge);
     padding: 25px;
     text-align: center;
 }
-/* Menüü */
 nav ul {
     display: flex;
     justify-content: center;
@@ -25,92 +50,106 @@ nav ul {
     padding: 0;
     margin: 20px 0;
 }
-/* Menüünupud */
-nav a {
-    display: block;
-    background-color: #2563eb;
-    color: white;
+/* Nuppude ühine kujundus */
+nav a,
+.kaardi-nupp {
+    display: inline-block;
+    background-color: var(--sinine);
+    color: var(--valge);
     padding: 12px 25px;
     text-decoration: none;
     border-radius: 8px;
     font-weight: 500;
     transition: 0.3s;
+}
+nav a {
     box-shadow: 0 3px 6px rgba(0, 0, 0, 0.15);
 }
-/* Hiirega nupule liikudes */
-nav a:hover {
-    background-color: #1d4ed8;
+/* Nuppude animatsioon */
+nav a:hover,
+.kaardi-nupp:hover {
+    background-color: var(--sinine-hover);
     transform: translateY(-3px);
     box-shadow: 0 5px 10px rgba(0, 0, 0, 0.2);
 }
-/* Aktiivne leht */
 nav a.active {
-    background-color: #1e40af;
+    background-color: var(--sinine-aktiivne);
 }
-/* Nupule vajutades */
-nav a:active {
+nav a:active,
+.kaardi-nupp:active {
     transform: scale(0.96);
 }
-/* Põhisisu */
-main {
-    max-width: 1100px;
-    width: 100%;
-    margin: 30px auto;
-    padding: 20px;
-    flex: 1;
-}
-/* Jalus */
-footer {
-    background-color: #14243d;
-    color: white;
+/* AVALEHE SISSEJUHATUS            */
+.avalehe-sissejuhatus {
     text-align: center;
-    padding: 20px;
-    margin-top: auto;
+    margin: 30px 0 40px;
 }
-footer a {
-    color: white;
+.avalehe-sissejuhatus h2 {
+    font-size: 32px;
+    color: var(--tumesinine);
+    margin-bottom: 10px;
 }
-/* Footeri sisu */
-footer p {
+.avalehe-sissejuhatus p {
+    color: var(--hall-tekst);
+    font-size: 16px;
+}
+/* KAARTIDE ÜHINE KUJUNDUS */
+.avalehe-kaart,
+.tood a {
+    background-color: var(--valge);
+    border: 1px solid var(--raam);
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.06);
+    transition: 0.3s;
+}
+/* Kaartide ühine animatsioon */
+.avalehe-kaart:hover,
+.tood a:hover {
+    transform: translateY(-5px);
+    border-color: var(--sinine);
+    box-shadow: 0 8px 20px rgba(37, 99, 235, 0.15);
+}
+/* AVALEHE KAARDID*/
+.avalehe-kaardid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+.avalehe-kaart {
+    padding: 35px 20px;
+    text-align: center;
+}
+.kaardi-ikoon {
     display: flex;
     justify-content: center;
     align-items: center;
-    gap: 12px;
-    margin: 0;
+    background-color: var(--helesinine);
+    color: var(--sinine);
+    width: 65px;
+    height: 65px;
+    border-radius: 12px;
+    margin: 0 auto 20px;
+    font-size: 30px;
 }
-/* GitHubi logo */
-.github-logo {
-    width: 28px;
-    height: 28px;
-    vertical-align: middle;
-    transition: 0.3s;
+.avalehe-kaart h3 {
+    font-size: 21px;
+    margin-bottom: 15px;
+    color: var(--tekst);
 }
-/* GitHubi logo animatsioon */
-.github-logo:hover {
-    transform: scale(1.2);
-    opacity: 0.8;
-}
-hr {
-    display: none;
-}
-* {
-    box-sizing: border-box;
-}
-/* Kodutööde ja tunnitööde jaotised */
-.tood {
-    background: transparent;
-    border: none;
-    padding: 0;
-    margin-top: 20px;
+.avalehe-kaart p {
+    color: var(--hall-tekst);
+    margin-bottom: 25px;
 }
 
-/* Jaotise pealkiri */
+/* KODUTÖÖD JA TUNNITÖÖD */
+.tood {
+    margin-top: 20px;
+}
 .tood h2 {
     font-size: 28px;
     margin-bottom: 25px;
-    color: #14243d;
+    color: var(--tumesinine);
 }
-
 /* Tööde paigutus */
 .tood ul {
     display: grid;
@@ -124,57 +163,77 @@ hr {
 .tood li {
     margin: 0;
 }
-
 /* Töö kaart */
 .tood a {
     display: flex;
     flex-direction: column;
     gap: 15px;
     height: 100%;
-    background-color: white;
     padding: 25px;
-    border-radius: 12px;
-    border: 1px solid #e2e8f0;
-    color: #1e293b;
+    color: var(--tekst);
     font-size: 18px;
     font-weight: 600;
     text-decoration: none;
-    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.06);
-    transition: 0.3s;
 }
-
-/* Ikoon kaardi alguses */
+/* Töö ikoon */
 .tood a::before {
     content: "📄";
     font-size: 26px;
-    background-color: #dbeafe;
+    background-color: var(--helesinine);
     padding: 10px;
     border-radius: 8px;
     width: fit-content;
 }
-
 /* Ava töö */
 .tood a::after {
     content: "Ava töö →";
-    color: #2563eb;
+    color: var(--sinine);
     font-size: 14px;
     margin-top: auto;
 }
-
-/* Hiirega kaardile liikudes */
-.tood a:hover {
-    transform: translateY(-5px);
-    border-color: #2563eb;
-    box-shadow: 0 8px 20px rgba(37, 99, 235, 0.15);
+/* footer ehk alus*/
+footer {
+    background-color: var(--tumesinine);
+    color: var(--valge);
+    text-align: center;
+    padding: 20px;
+    margin-top: auto;
 }
-
-/* Mobiilivaade */
+footer p {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    margin: 0;
+}
+footer a {
+    display: flex;
+    align-items: center;
+    color: var(--valge);
+    text-decoration: none;
+}
+/* GitHubi logo */
+footer .github-logo {
+    display: block;
+    width: 24px;
+    height: 24px;
+    max-width: 24px;
+    max-height: 24px;
+    transition: 0.3s;
+}
+.github-logo:hover {
+    transform: scale(1.2);
+    opacity: 0.8;
+}
+/* MOBIILIVAADE */
 @media (max-width: 600px) {
-    .tood ul {
-        grid-template-columns: 1fr;
-    }
-
-    main {
-        padding: 15px;
-    }
+    header {padding: 20px 10px;}
+    header h1 {font-size: 24px;}
+    nav ul {gap: 10px;}
+    nav a {padding: 10px 15px;}
+    main {padding: 15px;margin: 15px auto;}
+    .avalehe-kaardid,
+    .tood ul {grid-template-columns: 1fr;}
+    .avalehe-sissejuhatus h2 {font-size: 26px;}
+    .tood h2 {font-size: 24px;}
 }
