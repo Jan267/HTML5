@@ -17,6 +17,49 @@ body {
     height: 300px;
 }
 
+/* footer ehk alus*/
 footer {
-    margin-top: 30px;
+    background-color: var(--tumesinine);
+    color: var(--valge);
+    text-align: center;
+    padding: 20px;
+    margin-top: auto;
+}
+footer p {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    margin: 0;
+}
+footer a {
+    display: flex;
+    align-items: center;
+    color: var(--valge);
+    text-decoration: none;
+}
+/* GitHubi logo */
+footer .github-logo {
+    display: block;
+    width: 24px;
+    height: 24px;
+    max-width: 24px;
+    max-height: 24px;
+    transition: 0.3s;
+}
+.github-logo:hover {
+    transform: scale(1.2);
+    opacity: 0.8;
+}
+/* MOBIILIVAADE */
+@media (max-width: 600px) {
+    header {padding: 20px 10px;}
+    header h1 {font-size: 24px;}
+    nav ul {gap: 10px;}
+    nav a {padding: 10px 15px;}
+    main {padding: 15px;margin: 15px auto;}
+    .avalehe-kaardid,
+    .tood ul {grid-template-columns: 1fr;}
+    .avalehe-sissejuhatus h2 {font-size: 26px;}
+    .tood h2 {font-size: 24px;}
 }
