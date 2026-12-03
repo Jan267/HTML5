@@ -12,8 +12,12 @@
     --valge: #ffffff;
 }
 body {
+    margin: 0;
     font-family: Arial, sans-serif;
     text-align: center;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
 }
 
 table {
