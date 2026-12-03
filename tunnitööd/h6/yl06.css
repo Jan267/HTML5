@@ -70,15 +70,20 @@ footer .github-logo {
     transform: scale(1.2);
     opacity: 0.8;
 }
-/* MOBIILIVAADE */
-@media (max-width: 600px) {
-    header {padding: 20px 10px;}
-    header h1 {font-size: 24px;}
-    nav ul {gap: 10px;}
-    nav a {padding: 10px 15px;}
-    main {padding: 15px;margin: 15px auto;}
-    .avalehe-kaardid,
-    .tood ul {grid-template-columns: 1fr;}
-    .avalehe-sissejuhatus h2 {font-size: 26px;}
-    .tood h2 {font-size: 24px;}
+@media (max-width: 1000px) {
+    .galerii {
+        grid-template-columns: repeat(2, 300px);
+    }
+}
+
+@media (max-width: 650px) {
+    .galerii {
+        grid-template-columns: 1fr;
+        justify-items: center;
+    }
+
+    .galerii img {
+        max-width: 100%;
+        height: auto;
+    }
 }
