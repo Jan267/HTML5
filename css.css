@@ -84,6 +84,7 @@ nav a:active,
     text-align: center;
     margin: 30px 0 40px;
 }
+.avalehe-sissejuhatus h1,
 .avalehe-sissejuhatus h2 {
     font-size: 32px;
     color: var(--tumesinine);
