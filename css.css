@@ -258,6 +258,7 @@ footer .github-logo {
     .tood ul {
         grid-template-columns: 1fr;
     }
+    .avalehe-sissejuhatus h1,
     .avalehe-sissejuhatus h2 {
         font-size: 26px;
     }
