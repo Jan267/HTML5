@@ -1,0 +1,76 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+main {
+    flex: 1;
+    padding: 20px;
+}
+.galerii {
+    display: grid;
+    grid-template-columns: repeat(3, 300px);
+    gap: 15px;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+.galerii img {
+    width: 300px;
+    height: 300px;
+}
+
+/* footer ehk alus*/
+footer {
+    background-color: var(--tumesinine);
+    color: var(--valge);
+    text-align: center;
+    padding: 20px;
+    margin-top: auto;
+}
+footer p {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    margin: 0;
+}
+footer a {
+    display: flex;
+    align-items: center;
+    color: var(--valge);
+    text-decoration: none;
+}
+/* GitHubi logo */
+footer .github-logo {
+    display: block;
+    width: 24px;
+    height: 24px;
+    max-width: 24px;
+    max-height: 24px;
+    transition: 0.3s;
+}
+.github-logo:hover {
+    transform: scale(1.2);
+    opacity: 0.8;
+}
+@media (max-width: 1000px) {
+    .galerii {
+        grid-template-columns: repeat(2, 300px);
+    }
+}
+
+@media (max-width: 650px) {
+    .galerii {
+        grid-template-columns: 1fr;
+        justify-items: center;
+    }
+
+    .galerii img {
+        max-width: 100%;
+        height: auto;
+    }
+}

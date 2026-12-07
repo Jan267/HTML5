@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="et">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Jan Eelmaa">
+    <meta name="description" content="Jani HTML-harjutused ja koolitööd.">
+    <title>Õppematerjalid</title>
+    <link rel="icon" type="image/x-icon" href="img/favicon.ico">
+    <link rel="stylesheet" href="css.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="apple-touch-icon" sizes="180x180" href="img/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="img/favicon-16x16.png">
+    <link rel="manifest" href="img/site.webmanifest">
+</head>
+<body>
+    <header>
+      <!-- <h1>Jani HTML-harjutused</h1> -->
+
+        <nav>
+            <ul>
+                <li><a href="index.html">Avaleht</a></li>
+                <li><a href="tunnitööd.html">Tunnitööd</a></li>
+                <li><a href="kodutööd.html">Kodutööd</a></li>
+				<li><a href="õppematerjalid.html" class="active">Õppematerjalid</a></li>
+            </ul>
+        </nav>
+    </header>
+<main>
+
+    <section class="avalehe-sissejuhatus">
+        <h1>Kasutatud õppematerjalid</h1>
+        <p>HTML5 kursusel kasutatud juhendid ja kasulikud veebilehed.</p>
+    </section>
+
+    <div class="oppematerjalid">
+
+        <article class="avalehe-kaart">
+            <div class="kaardi-ikoon">
+                <i class="fa-solid fa-code"></i>
+            </div>
+
+            <h2>W3Schools</h2>
+            <p>HTML-i ja CSS-i õppematerjalid.</p>
+            <a href="https://www.w3schools.com/"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="kaardi-nupp">
+                Ava materjal ↗
+            </a>
+        </article>
+
+        <article class="avalehe-kaart">
+            <div class="kaardi-ikoon">
+                <i class="fa-solid fa-book-open"></i>
+            </div>
+
+            <h2>Metshein.com</h2>
+            <p>Eestikeelsed õppematerjalid.</p>
+            <a href="https://www.metshein.com/"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="kaardi-nupp">
+                Ava materjal ↗
+            </a>
+        </article>
+
+        <article class="avalehe-kaart">
+            <div class="kaardi-ikoon">
+                <i class="fa-solid fa-circle-check"></i>
+            </div>
+            <h2>W3C Validator</h2>
+            <p>HTML-koodi valideerimine.</p>
+
+            <a href="https://validator.w3.org/"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="kaardi-nupp">
+                Ava materjal ↗
+            </a>
+        </article>
+        <article class="avalehe-kaart">
+            <div class="kaardi-ikoon">
+                <i class="fa-solid fa-image"></i>
+            </div>
+
+            <h2>Lorem Picsum</h2>
+            <p>Pildid HTML-harjutusteks.</p>
+
+            <a href="https://picsum.photos/"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="kaardi-nupp">
+                Ava materjal ↗
+            </a>
+        </article>
+
+        <article class="avalehe-kaart">
+            <div class="kaardi-ikoon">
+                <i class="fa-solid fa-star"></i>
+            </div>
+
+            <h2>Font Awesome</h2>
+            <p>Veebilehel kasutatud ikoonid.</p>
+
+            <a href="https://fontawesome.com/"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="kaardi-nupp">
+                Ava materjal ↗
+            </a>
+        </article>
+
+    </div>
+
+</main>
+<div id="footer"></div>
+
+<script>
+    fetch("/HTML5/footer.html")
+        .then(response => response.text())
+        .then(data => {
+            document.getElementById("footer").innerHTML = data;
+        });
+</script>
+</body>
+</html>

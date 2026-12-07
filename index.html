@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="et">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Jan Eelmaa">
+    <meta name="description" content="Jani HTML-harjutused ja koolitööd.">
+    <title>Avaleht</title>
+    <link rel="stylesheet" href="css.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="icon" type="image/x-icon" href="img/favicon.ico">
+    <link rel="apple-touch-icon" sizes="180x180" href="img/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="img/favicon-16x16.png">
+    <link rel="manifest" href="img/site.webmanifest">
+</head>
+
+<body>
+
+    <header>
+        <nav>
+            <ul>
+                <li><a href="index.html" class="active">Avaleht</a></li>
+                <li><a href="tunnitööd.html">Tunnitööd</a></li>
+                <li><a href="kodutööd.html">Kodutööd</a></li>
+                <li><a href="õppematerjalid.html">Õppematerjalid</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section class="avalehe-sissejuhatus">
+            <h1>Tere tulemast!</h1>
+            <p>Siit leiad minu HTML5 kursuse kodutööd ja tunnis tehtud harjutused.</p>
+        </section>
+        <div class="avalehe-kaardid">
+            <article class="avalehe-kaart">
+                <div class="kaardi-ikoon">
+                    <i class="fa-solid fa-house" aria-hidden="true"></i>
+                </div>
+                <h2>Minu kodutööd</h2>
+                <p>Iseseisvalt tehtud ülesanded</p>
+                <a href="kodutööd.html" class="kaardi-nupp">Vaata ülesandeid →</a>
+            </article>
+            <article class="avalehe-kaart">
+                <div class="kaardi-ikoon">
+                    <i class="fa-solid fa-code" aria-hidden="true"></i>
+                </div>
+                <h2>Minu tunnitööd</h2>
+                <p>Tunnis tehtud HTML5 harjutused</p>
+                <a href="tunnitööd.html" class="kaardi-nupp">Vaata ülesandeid →</a>
+            </article>
+        </div>
+    </main>
+    <div id="footer"></div>
+    <script>
+        fetch("/HTML5/footer.html")
+            .then(response => response.text())
+            .then(data => {
+                document.getElementById("footer").innerHTML = data;
+            });
+    </script>
+</body>
+</html>
