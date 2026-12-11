@@ -21,31 +21,31 @@ body {
     line-height: 100px;
     padding-left: 20px;
 }
-
-nav {
+.menu {
     background-color: #000;
     height: 60px;
     line-height: 60px;
 }
 
-nav ul {
+.nav {
     list-style-type: none;
 }
 
-nav li {
+.nav li {
     float: left;
     padding-left: 20px;
 }
 
-nav a {
+.nav a {
     color: #fff;
     text-decoration: none;
 }
 
-nav a:hover {
+.nav a:hover {
     color: #a3a3a3;
     text-decoration: underline;
 }
+
 
     /* Sisu*/
 .content{
