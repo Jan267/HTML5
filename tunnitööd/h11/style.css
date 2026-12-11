@@ -4,11 +4,23 @@ body {
     padding: 0;
     margin: 0;
     }
+
+    /* Kogus*/
     .container{
         max-width:800px;
         margin: auto;
         background-color: #fff;
     }
+    /* Päis*/
+.header{
+    background-color: black;
+    
+}
+
+    /* Sisu*/
     .content{
         background-color: blue;
     }
+
+
+    /* Jalus  */
