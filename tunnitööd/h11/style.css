@@ -55,5 +55,7 @@ nav a:hover {
 h2. p{
     margin: 20px;
 }
-
+.content img{
+    width: 100%;
+}
     /* Jalus  */
