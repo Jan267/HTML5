@@ -8,38 +8,38 @@
 </head>
 <body>
     <h1>Õpilaste registeerimisvorm</h1>
-    <from method="get" action="#">
+    <form method="get" action="#">
         <fieldset>
-        <legend>Isikuandmed</legend>
-        <label for="Enimi">Eesinimi</label><br>
-        <input type="text" name="Enimi" id="Enimi" placeholder="nt Jüri" maxlength="30" required>
-        <br>
-        <label for="Pnimi">Perenimi</label><br>
-        <input type="text" name="Pnimi" id="Pnimi" placeholder="nt Maasikas" maxlength="30" >
-        <br>
-        <label for="kp">Sünnikuupäev</label>
-        <input type="date" id="kp" min="1950-01-01" max="2026-12-31">
-        </br>
-        <input type="radio" name="sugu">Mees
-        <input type="radio" name="sugu">Naine 
-        <input type="radio" name="sugu">Muu
-        <BR>
-        <button type="submit">Saada</button>
-        <button type="reset">Tühjenda</button>
-    </fieldset>
-    </from>
-<footer>
-    <p>
-        &copy; 2026 | Jan |
-        <a href="https://github.com/Jan267/HTML5"
-           target="_blank"
-           rel="noopener noreferrer"
-           title="Vaata GitHubis">
-            <img src="https://cdn.jsdelivr.net/npm/simple-icons@v14/icons/github.svg"
-                 alt="GitHub"
-                 class="github-logo">
-        </a>
-    </p>
-</footer>
+            <legend>Isikuandmed</legend>
+            <label for="Enimi">Eesinimi</label><br>
+            <input type="text" name="Enimi" id="Enimi" placeholder="nt Jüri" maxlength="30" required>
+            <br>
+            <label for="Pnimi">Perenimi</label><br>
+            <input type="text" name="Pnimi" id="Pnimi" placeholder="nt Maasikas" maxlength="30">
+            <br>
+            <label for="kp">Sünnikuupäev</label>
+            <input type="date" id="kp" name="kp" min="1950-01-01" max="2026-12-31">
+            <br>
+            <input type="radio" name="sugu" id="mees" value="mees"> <label for="mees">Mees</label>
+            <input type="radio" name="sugu" id="naine" value="naine"> <label for="naine">Naine</label>
+            <input type="radio" name="sugu" id="muu" value="muu"> <label for="muu">Muu</label>
+            <br>
+            <button type="submit">Saada</button>
+            <button type="reset">Tühjenda</button>
+        </fieldset>
+    </form>
+    <footer>
+        <p>
+            &copy; 2026 | Jan |
+            <a href="https://github.com/Jan267/HTML5"
+               target="_blank"
+               rel="noopener noreferrer"
+               title="Vaata GitHubis">
+                <img src="https://cdn.jsdelivr.net/npm/simple-icons@v14/icons/github.svg"
+                     alt="GitHub"
+                     class="github-logo">
+            </a>
+        </p>
+    </footer>
 </body>
 </html>
