@@ -58,4 +58,12 @@ h2. p{
 .content img{
     width: 100%;
 }
+.content ul{
+    margin-left: 20px;
+}
     /* Jalus  */
+.footer{
+    background-color: #000;
+    color:#fff;
+    line-height: 100px;
+}
