@@ -29,10 +29,10 @@ body {
 
 .nav {
     list-style-type: none;
+    display: flex;
 }
 
 .nav li {
-    float: left;
     padding-left: 20px;
 }
 
@@ -45,8 +45,6 @@ body {
     color: #a3a3a3;
     text-decoration: underline;
 }
-
-
     /* Sisu*/
 .content{
     padding: 20px;
