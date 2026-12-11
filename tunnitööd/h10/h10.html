@@ -11,19 +11,18 @@
     <from method="get" action="#">
         <label for="Enimi">Eesinimi</label><br>
         <input type="text" name="Enimi" id="Enimi" placeholder="nt Jüri" maxlength="30" >
-
+        <br>
+        <label for="Pnimi">Perenimi</label><br>
+        <input type="text" name="Pnimi" id="Pnimi" placeholder="nt Maasikas" maxlength="30" >
+        <br>
+        <label for="kp">Sünnikuupäev</label>
+        <input type="date">
+        </br>
         <button type="submit">Saada</button>
         <button type="reset">Tühjenda</button>
     </from>
-
+    <footer>
+        <p>&copy; 2026 <a href="https://jan267.github.io/HTML5/tunnit%C3%B6%C3%B6d/h9/yl09.html">Jan Eelmaa</a></p>
+    </footer>
 </body>
-<div id="footer"></div>
-
-<script>
-    fetch("../../HTML5/footer.html")
-        .then(response => response.text())
-        .then(data => {
-            document.getElementById("footer").innerHTML = data;
-        });
-</script>
 </html>
