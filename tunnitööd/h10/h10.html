@@ -9,14 +9,14 @@
 <body>
     <h1>Õpilaste registeerimisvorm</h1>
     <from method="get" action="#">
-        <label for="Enimi">Eesinimi</label>
+        <label for="Enimi">Eesinimi</label><br>
         <input type="text" name="Enimi" id="Enimi">
     </from>
 
 <div id="footer"></div>
 
 <script>
-    fetch("/HTML5/footer.html")
+    fetch("../HTML5/footer.html")
         .then(response => response.text())
         .then(data => {
             document.getElementById("footer").innerHTML = data;
