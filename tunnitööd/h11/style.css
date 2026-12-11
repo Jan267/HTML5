@@ -7,4 +7,8 @@ body {
     .container{
         max-width:800px;
         margin: auto;
+        background-color: #fff;
+    }
+    .content{
+        background-color: blue;
     }
